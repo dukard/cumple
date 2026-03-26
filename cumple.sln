@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cumple", "cumple\cumple.csproj", "{D6511482-F0E8-4899-9BBF-E1E6DCEDB31B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6511482-F0E8-4899-9BBF-E1E6DCEDB31B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6511482-F0E8-4899-9BBF-E1E6DCEDB31B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6511482-F0E8-4899-9BBF-E1E6DCEDB31B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6511482-F0E8-4899-9BBF-E1E6DCEDB31B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6C71D82-5752-4CC0-8265-962F6BD43407}
+	EndGlobalSection
+EndGlobal
